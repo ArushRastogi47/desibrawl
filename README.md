@@ -1,7 +1,11 @@
 # Desi Brawl
 
+**Play it here:** https://arushrastogi47.github.io/desibrawl/
+
 A zero-cost, browser-based 2D pixel-art street fighting game with an Indian
 bazaar & rooftop theme. Built with **Vite + React + TypeScript + Phaser 3**.
+
+> Just made this for timepass — nothing serious, just for fun!
 
 ## Features
 
