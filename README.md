@@ -28,6 +28,14 @@ npm run preview  # preview production build locally
 
 No backend, database, account system, API keys, or paid services are required.
 
+## Deployment (GitHub Pages)
+
+`.github/workflows/deploy.yml` builds `dist/` (`base: './'`) and deploys automatically on every push to `main`:
+
+1. Push to `main` on GitHub (`ArushRastogi47/desibrawl`).
+2. In the GitHub repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. The live site will be published at `https://arushrastogi47.github.io/desibrawl/`.
+
 ## Controls
 
 ### 1P Mode (vs CPU)
