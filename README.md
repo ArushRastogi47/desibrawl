@@ -6,6 +6,7 @@ A zero-cost, browser-based 2D pixel-art street fighting game with an Indian
 bazaar & rooftop theme. Built with **Vite + React + TypeScript + Phaser 3**.
 
 > Just made this for timepass — nothing serious, just for fun!
+> <img width="849" height="620" alt="Screenshot 2026-12-18 at 10 35 15 PM" src="https://github.com/user-attachments/assets/25116879-f2c9-47a6-82d3-632320cf4c92" />
 
 ## Features
 
